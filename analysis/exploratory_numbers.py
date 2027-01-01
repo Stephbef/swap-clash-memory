@@ -238,4 +238,25 @@ for bl, nm in (("N", "NQ-Swap"), ("C", "ConFiQA")):
         (su, nu), (sk, nk) = s_(d, u), s_(d, k); a_ = 100 * su.sum(1) / nu.sum(1); b_ = 100 * (nu * sk / np.maximum(nk, 1)).sum(1) / nu.sum(1)        # known facts, weighted to the models of the group without memory
         put(f"pub_mix.{nm}.{fm}.known", b_); put(f"pub_mix.{nm}.{fm}.share", 100 * a_ / b_)
         J = [j for j in range(len(ks)) if u[:, j].any() and k[:, j].any()]; g_ = np.array([d[k[:, j], j].mean() - d[u[:, j], j].mean() for j in J]); ix = np.random.default_rng(7103).integers(0, len(J), (B, len(J))); put(f"pub_same_question.{nm}.{fm}.diff", 100 * np.concatenate([[g_.mean()], g_[ix].mean(1)])); put(f"pub_same_question.{nm}.{fm}.n", len(J))
+# ------------------------------------------------------------------ asked by readers of the draft
+# --- plain written format: when the value of the page is lost, is the original one returned, or something else?
+ORIG = {q: np.array([[float(SC.donne(t, i["val"]["n"], (), i["fam"] == "date")) for t, i in zip(row, I2)] for row in txt(R3, K, f"gb.{q}")]) for q in ("RP", "RS", "FP", "FS")}; br = Boot(grp, 7201)
+for f, fm in F.items():
+    m = EX & fm
+    for q in ORIG:
+        other = 1 - FORM["base"][q] - ORIG[q]; assert other.min() >= 0
+        put(f"returned.{q}.original.{f}", br.mean(ORIG[q], m)); put(f"returned.{q}.other.{f}", br.mean(other, m))
+    put(f"returned.real_clash_minus_fit.{f}", br.mean(ORIG["RS"] - ORIG["RP"], m)); put(f"returned.invented_clash_minus_fit.{f}", br.mean(ORIG["FS"] - ORIG["FP"], m))
+    for nm, z in (("known", m & recall), ("other", m & ~recall)): put(f"returned.{nm}.{f}", {q: ci(br.mean(ORIG[q], z)) for q in ORIG})
+    # --- larger models: what remains of the rejection of clashing values with an invented subject
+    rr, ff = br.mean((X["Rn"] - X["RS"])[LARGE], m[LARGE]), br.mean((X["Fn"] - X["FS"])[LARGE], m[LARGE]); put(f"large.rejection.{f}", [ci(rr), ci(ff), ci(100 * ff / rr)])
+    put(f"name_on_fitting_level.{f}", br.mean(X["RP"] - X["FP"], m)); put(f"name_on_original_level.{f}", br.mean(X["Rn"] - X["Fn"], m))
+# --- synthetic pages without the two Ministral models
+for f, top in (("lieu", "2"), ("date", "1")):
+    its = [i for i in I3 if i["bloc"] == "T" and i["fam"] == f]; ks = [i["item"] for i in its]; ex = others_agree(yes(R3, ks, "dit.0P")); E = yes(R3, ks, f"dit.{top}P") - yes(R3, ks, f"dit.{top}S"); z = ex.copy(); z[[MODELS.index("MI-8"), MODELS.index("MI-14")]] = False
+    b = Boot(["|".join(sorted(i["val"].values())) for i in its], 7202); put(f"syn_no_ministral.{f}", b.mean(E, z)); pm = [round(float(b.mean(E[[i]], ex[[i]])[0]), 4) for i in range(NM)]; put(f"syn_zero_models.{f}", [int(sum(x == 0 for x in pm)), int(sum(pm[i] == 0 for i in LARGE)), int(sum(x >= 5 for x in pm))])
+# --- place pages without a stated contradiction
+import os
+ST = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "stated_contradictions.json")))["places"]; stated = np.array([ST.get(k, {}).get("stated", False) for k in K])
+m = EX & F["places"] & ~stated; put("unstated.n_pages", int((F["places"] & ~stated).sum())); put("unstated.all", br.mean(D, m)); put("unstated.neither", br.mean(D, m & ~recognised & ~recall)); put("unstated.neither_n", int((m & ~recognised & ~recall).sum())); put("unstated.large", br.mean(D[LARGE], m[LARGE]))
 json.dump(N, open(OUT, "w"), indent=1); print(len(N), "exploratory values written")

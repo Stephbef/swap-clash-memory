@@ -1,6 +1,6 @@
 """Every decimal number and every interval in the text must exist in paper_numbers.json or in exploratory_numbers.json (or in the short list of values from earlier experiments and settings)."""
 import json, re, sys
-N = [json.load(open("analysis/paper_numbers.json")), json.load(open("analysis/exploratory_numbers.json"))]; V, I = set(), set()
+N = [json.load(open("analysis/paper_numbers.json")), json.load(open("analysis/exploratory_numbers.json")), json.load(open("human_check/human_check.json"))]; V, I = set(), set()
 def walk(x):
     if isinstance(x, dict): [walk(v) for v in x.values()]
     elif isinstance(x, list):

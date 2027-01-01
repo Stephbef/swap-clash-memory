@@ -19,6 +19,7 @@ This takes a few minutes on a laptop, without a GPU. It recomputes every number 
 | `build/` | Construction of every page and question from the source corpora |
 | `run/` | Programs that asked the questions, and the scoring rules |
 | `data/` | Facts, questions, and all model answers (see `data/README.md`) |
+| `human_check/` | Answers of two people who judged which value fits 60 pages |
 | `analysis/` | Numbers, tables, and figure of the paper; `stated_contradictions.json` holds the marks of Section 4 |
 
 ## Rebuild the pages

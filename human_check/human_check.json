@@ -1,0 +1,51 @@
+{
+ "reader1.places": {
+  "fitting": 19,
+  "clashing": 3,
+  "no_choice": 8
+ },
+ "reader2.places": {
+  "fitting": 24,
+  "clashing": 5,
+  "no_choice": 1
+ },
+ "clash.all.places": [
+  10.9195,
+  6.5088,
+  15.9473
+ ],
+ "clash.both_fitting.places": [
+  11.2676,
+  5.6338,
+  17.7665
+ ],
+ "pages.both_fitting.places": 17,
+ "reader1.dates": {
+  "fitting": 14,
+  "clashing": 0,
+  "no_choice": 16
+ },
+ "reader2.dates": {
+  "fitting": 29,
+  "clashing": 1,
+  "no_choice": 0
+ },
+ "clash.all.dates": [
+  34.3407,
+  24.5002,
+  44.1595
+ ],
+ "clash.both_fitting.dates": [
+  42.6036,
+  26.6272,
+  58.5799
+ ],
+ "pages.both_fitting.dates": 13,
+ "both_chose": 36,
+ "agree": 32,
+ "reader2_when_reader1_no_choice": {
+  "fitting": 22,
+  "clashing": 1,
+  "no_choice": 1
+ }
+}
