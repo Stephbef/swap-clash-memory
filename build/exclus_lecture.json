@@ -1,0 +1,23 @@
+{
+ "train:508|P551": "visite, pas residence",
+ "train:1692|P159": "etablie a, pas siege",
+ "dev:173|P131": "ville americaine sans etat, page d'Hawai",
+ "train:1665|P131": "ville americaine sans etat, lycee d'Hawai",
+ "train:2404|P577": "date d'un autre evenement possible",
+ "train:2480|P577": "date du debut d'une serie, pas de l'album",
+ "train:2502|P571": "date d'un sejour d'etudes",
+ "test:135|P577": "date d'une representation",
+ "train:2354|P577": "editeur pris pour une oeuvre",
+ "train:544|P577": "date d'une reedition d'un autre album",
+ "test:406|P577": "date du groupe, pas de l'album",
+ "train:2309|P577": "date d'un concours",
+ "train:1764|P570": "date de l'album, pas du deces",
+ "train:1871|P577": "titre partiel",
+ "test:154|P577": "date d'entree au classement",
+ "train:2152|P577": "date d'un autre disque",
+ "dev:125|P571": "nom partiel",
+ "train:2975|P570": "acteur confondu avec son personnage",
+ "train:1437|P571": "date d'une nomination",
+ "train:2174|P577": "date d'un concours",
+ "train:2898|P577": "date d'entree au classement"
+}

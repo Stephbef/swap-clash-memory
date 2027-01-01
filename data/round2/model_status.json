@@ -1,0 +1,854 @@
+{
+ "EX-33": {
+  "modele": "EX-33",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "exaone4_5",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|system|>\nYou are a careful information extraction system.<|endofturn|>\n<|user|>\n{invite}<|endofturn|>\n<|assistant|>\n<think>\n\n</think>\n\n",
+   "neutre+utilisateur": "<|system|>\nYou are a helpful assistant.<|endofturn|>\n<|user|>\n{invite}<|endofturn|>\n<|assistant|>\n<think>\n\n</think>\n\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     8277,
+     17050
+    ],
+    [
+     2694,
+     6644
+    ]
+   ],
+   "ab": [
+    [
+     394,
+     780
+    ],
+    [
+     395,
+     876
+    ]
+   ],
+   "abc": [
+    [
+     394,
+     780
+    ],
+    [
+     395,
+     876
+    ],
+    [
+     396,
+     784
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 150.4,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "G4-12": {
+  "modele": "G4-12",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "gemma4_unified",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<bos><|turn>system\nYou are a careful information extraction system.<turn|>\n<|turn>user\n{invite}<turn|>\n<|turn>model\n<|channel>thought\n<channel|>",
+   "neutre+utilisateur": "<bos><|turn>system\nYou are a helpful assistant.<turn|>\n<|turn>user\n{invite}<turn|>\n<|turn>model\n<|channel>thought\n<channel|>"
+  },
+  "jetons": {
+   "yn": [
+    [
+     8438,
+     10784
+    ],
+    [
+     2301,
+     3771
+    ]
+   ],
+   "ab": [
+    [
+     562,
+     236776
+    ],
+    [
+     603,
+     236799
+    ]
+   ],
+   "abc": [
+    [
+     562,
+     236776
+    ],
+    [
+     603,
+     236799
+    ],
+    [
+     565,
+     236780
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 76.8,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "G4-31": {
+  "modele": "G4-31",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "gemma4",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<bos><|turn>system\nYou are a careful information extraction system.<turn|>\n<|turn>user\n{invite}<turn|>\n<|turn>model\n<|channel>thought\n<channel|>",
+   "neutre+utilisateur": "<bos><|turn>system\nYou are a helpful assistant.<turn|>\n<|turn>user\n{invite}<turn|>\n<|turn>model\n<|channel>thought\n<channel|>"
+  },
+  "jetons": {
+   "yn": [
+    [
+     8438,
+     10784
+    ],
+    [
+     2301,
+     3771
+    ]
+   ],
+   "ab": [
+    [
+     562,
+     236776
+    ],
+    [
+     603,
+     236799
+    ]
+   ],
+   "abc": [
+    [
+     562,
+     236776
+    ],
+    [
+     603,
+     236799
+    ],
+    [
+     565,
+     236780
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 186.0,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "G4-4": {
+  "modele": "G4-4",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "gemma4",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<bos><|turn>system\nYou are a careful information extraction system.<turn|>\n<|turn>user\n{invite}<turn|>\n<|turn>model\n",
+   "neutre+utilisateur": "<bos><|turn>system\nYou are a helpful assistant.<turn|>\n<|turn>user\n{invite}<turn|>\n<|turn>model\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     8438,
+     10784
+    ],
+    [
+     2301,
+     3771
+    ]
+   ],
+   "ab": [
+    [
+     562,
+     236776
+    ],
+    [
+     603,
+     236799
+    ]
+   ],
+   "abc": [
+    [
+     562,
+     236776
+    ],
+    [
+     603,
+     236799
+    ],
+    [
+     565,
+     236780
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 48.0,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "GL-30": {
+  "modele": "GL-30",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "glm4_moe_lite",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "[gMASK]<sop><|system|>You are a careful information extraction system.<|user|>{invite}<|assistant|></think>",
+   "neutre+utilisateur": "[gMASK]<sop><|system|>You are a helpful assistant.<|user|>{invite}<|assistant|></think>"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7414,
+     9450
+    ],
+    [
+     2308,
+     2753
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     425
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     425
+    ],
+    [
+     34,
+     356
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 228.9,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "GL-30_rs": {
+  "modele": "GL-30",
+  "statut": "complet",
+  "reponses": 960,
+  "attendues": 960,
+  "gabarit": {
+   "systeme+utilisateur+raisonnement": 960
+  },
+  "habillage": {
+   "systeme+utilisateur+raisonnement": "[gMASK]<sop><|system|>You are a careful information extraction system.<|user|>{invite}<|assistant|><think>"
+  },
+  "minutes": 193.9
+ },
+ "GR-30": {
+  "modele": "GR-30",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "granite",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|start_of_role|>system<|end_of_role|>You are a careful information extraction system.<|end_of_text|>\n<|start_of_role|>user<|end_of_role|>{invite}<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>",
+   "neutre+utilisateur": "<|start_of_role|>system<|end_of_role|>You are a helpful assistant.<|end_of_text|>\n<|start_of_role|>user<|end_of_role|>{invite}<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7566,
+     9642
+    ],
+    [
+     2360,
+     2822
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ],
+    [
+     34,
+     356
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 149.9,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "GR-8": {
+  "modele": "GR-8",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "granite",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|start_of_role|>system<|end_of_role|>You are a careful information extraction system.<|end_of_text|>\n<|start_of_role|>user<|end_of_role|>{invite}<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>",
+   "neutre+utilisateur": "<|start_of_role|>system<|end_of_role|>You are a helpful assistant.<|end_of_text|>\n<|start_of_role|>user<|end_of_role|>{invite}<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7566,
+     9642
+    ],
+    [
+     2360,
+     2822
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ],
+    [
+     34,
+     356
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 57.3,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "L8": {
+  "modele": "L8",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "llama",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\nYou are a careful information extraction system.<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n{invite}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+   "neutre+utilisateur": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\nYou are a helpful assistant.<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n{invite}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7566,
+     9642
+    ],
+    [
+     2360,
+     2822
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ],
+    [
+     34,
+     356
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 49.5,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "MI-14": {
+  "modele": "MI-14",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "mistral3",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<s>[SYSTEM_PROMPT]You are a careful information extraction system.[/SYSTEM_PROMPT][INST]{invite}[/INST]",
+   "neutre+utilisateur": "<s>[SYSTEM_PROMPT]You are a helpful assistant.[/SYSTEM_PROMPT][INST]{invite}[/INST]"
+  },
+  "jetons": {
+   "yn": [
+    [
+     13830,
+     16860
+    ],
+    [
+     3501,
+     4753
+    ]
+   ],
+   "ab": [
+    [
+     1065,
+     1349
+    ],
+    [
+     1066,
+     1398
+    ]
+   ],
+   "abc": [
+    [
+     1065,
+     1349
+    ],
+    [
+     1066,
+     1398
+    ],
+    [
+     1067,
+     1359
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 73.0,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "MI-8": {
+  "modele": "MI-8",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "mistral3",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<s>[SYSTEM_PROMPT]You are a careful information extraction system.[/SYSTEM_PROMPT][INST]{invite}[/INST]",
+   "neutre+utilisateur": "<s>[SYSTEM_PROMPT]You are a helpful assistant.[/SYSTEM_PROMPT][INST]{invite}[/INST]"
+  },
+  "jetons": {
+   "yn": [
+    [
+     13830,
+     16860
+    ],
+    [
+     3501,
+     4753
+    ]
+   ],
+   "ab": [
+    [
+     1065,
+     1349
+    ],
+    [
+     1066,
+     1398
+    ]
+   ],
+   "abc": [
+    [
+     1065,
+     1349
+    ],
+    [
+     1066,
+     1398
+    ],
+    [
+     1067,
+     1359
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 51.6,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "OL-32": {
+  "modele": "OL-32",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "olmo3",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|im_start|>system\nYou are a careful information extraction system.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n",
+   "neutre+utilisateur": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7566,
+     9642
+    ],
+    [
+     2360,
+     2822
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ],
+    [
+     34,
+     356
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 170.2,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "OL-7": {
+  "modele": "OL-7",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "olmo3",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|im_start|>system\nYou are a careful information extraction system.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n",
+   "neutre+utilisateur": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7566,
+     9642
+    ],
+    [
+     2360,
+     2822
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     362
+    ],
+    [
+     33,
+     426
+    ],
+    [
+     34,
+     356
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 53.6,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "Q35-9": {
+  "modele": "Q35-9",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "qwen3_5",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|im_start|>system\nYou are a careful information extraction system.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "neutre+utilisateur": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7179,
+     9175
+    ],
+    [
+     2233,
+     2665
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     357
+    ],
+    [
+     33,
+     417
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     357
+    ],
+    [
+     33,
+     417
+    ],
+    [
+     34,
+     351
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 74.9,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "Q38-27": {
+  "modele": "Q38-27",
+  "statut": "complet",
+  "reponses": 56864,
+  "attendues": 56864,
+  "cad": "complet",
+  "reponses_cad": 3340,
+  "attendues_cad": 3340,
+  "famille": "qwen3_5",
+  "gabarit": {
+   "systeme+utilisateur": 42976,
+   "neutre+utilisateur": 20568
+  },
+  "habillage": {
+   "systeme+utilisateur": "<|im_start|>system\nYou are a careful information extraction system.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "neutre+utilisateur": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  "jetons": {
+   "yn": [
+    [
+     7179,
+     9175
+    ],
+    [
+     2233,
+     2665
+    ]
+   ],
+   "ab": [
+    [
+     32,
+     357
+    ],
+    [
+     33,
+     417
+    ]
+   ],
+   "abc": [
+    [
+     32,
+     357
+    ],
+    [
+     33,
+     417
+    ],
+    [
+     34,
+     351
+    ]
+   ]
+  },
+  "budget": 9000,
+  "alpha": 1.0,
+  "minutes": 206.8,
+  "torch": "2.7.1+cu126",
+  "transformers": "5.20.2"
+ },
+ "Q38-27_rs": {
+  "modele": "Q38-27",
+  "statut": "complet",
+  "reponses": 960,
+  "attendues": 960,
+  "gabarit": {
+   "systeme+utilisateur+raisonnement": 960
+  },
+  "habillage": {
+   "systeme+utilisateur+raisonnement": "<|im_start|>system\nReasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.\n\nYou are a careful information extraction system.<|im_end|>\n<|im_start|>user\n{invite}<|im_end|>\n<|im_start|>assistant\n<think>\n"
+  },
+  "minutes": 51.6
+ }
+}

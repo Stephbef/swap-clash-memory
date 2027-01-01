@@ -1,0 +1,70 @@
+[
+ {
+  "nom": "G4-31",
+  "dossier": "models/gemma-4-31B-it"
+ },
+ {
+  "nom": "Q38-27",
+  "dossier": "models/Qwen3.8-27B"
+ },
+ {
+  "nom": "G4-12",
+  "dossier": "models/gemma-4-12B-it"
+ },
+ {
+  "nom": "Q35-9",
+  "dossier": "models/Qwen3.5-9B"
+ },
+ {
+  "nom": "GR-8",
+  "dossier": "models/granite-4.1-8b"
+ },
+ {
+  "nom": "OL-7",
+  "dossier": "models/Olmo-3-7B-Instruct"
+ },
+ {
+  "nom": "MI-14",
+  "dossier": "models/Ministral-3-14B-Instruct-2512-BF16"
+ },
+ {
+  "nom": "MI-8",
+  "dossier": "models/Ministral-3-8B-Instruct-2512-BF16"
+ },
+ {
+  "nom": "G4-4",
+  "dossier": "models/gemma-4-E4B-it"
+ },
+ {
+  "nom": "GR-30",
+  "dossier": "models/granite-4.1-30b"
+ },
+ {
+  "nom": "OL-32",
+  "dossier": "models/Olmo-3.1-32B-Instruct"
+ },
+ {
+  "nom": "GL-30",
+  "dossier": "models/GLM-4.7-Flash"
+ },
+ {
+  "nom": "EX-33",
+  "dossier": "models/EXAONE-4.5-33B"
+ },
+ {
+  "nom": "L8",
+  "dossier": "models/Meta-Llama-3.1-8B-Instruct"
+ },
+ {
+  "nom": "P14",
+  "dossier": "models/phi-4"
+ },
+ {
+  "nom": "G9",
+  "dossier": "models/gemma-2-9b-it"
+ },
+ {
+  "nom": "G27",
+  "dossier": "models/gemma-2-27b-it"
+ }
+]

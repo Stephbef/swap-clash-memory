@@ -1,0 +1,13 @@
+numpy
+scipy
+matplotlib
+# only to rebuild the pages (build/)
+geonamescache
+gender-guesser
+Unidecode
+Faker
+countryinfo
+pandas
+# only to run the models (run/)
+# torch==2.7.1
+# transformers==5.20.2

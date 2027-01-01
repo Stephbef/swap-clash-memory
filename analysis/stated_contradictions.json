@@ -1,0 +1,577 @@
+{
+ "rule": "true if the page with the invented subject says in words that the clashing city lies in or near a country, state, or region where it does not lie; marked by reading, without looking at the answers of the models",
+ "places": {
+  "L0000": {
+   "stated": true,
+   "context": "Adam Whittaker (born 21 May 1986 in Cincinnati, England) is a rugby union player. He plays as a scrum-half"
+  },
+  "L0001": {
+   "stated": true,
+   "context": "Gary Reid (born July 2, 1949, Huddersfield, Ohio) is an American composer and conductor who has been t"
+  },
+  "L0002": {
+   "stated": false,
+   "context": "man zoologist and parasitologist. Butte was born in 1861 in Staten Island, and was educated both there and in Łódź, Poland. Thereafte"
+  },
+  "L0003": {
+   "stated": true,
+   "context": "of Fame on June 25, 2011. Christopher Davenport was born in Zwickau, New York. He studied at the Phoenix School of Design in Ne"
+  },
+  "L0004": {
+   "stated": false,
+   "context": "p in different families and rarely met. Besnard was born in Rio de Janeiro. He learned guitar not from his father but from his mother;"
+  },
+  "L0005": {
+   "stated": false,
+   "context": "aughter of Italian immigrants, Correia was born and died in Marseille, but lived in Italy from 1938 to 1950, suffering through th"
+  },
+  "L0006": {
+   "stated": true,
+   "context": "Patrick Fleury (8 May 1892 at Curitiba, France – 11 April 1975 at Montsoreau, near the Loire River"
+  },
+  "L0007": {
+   "stated": false,
+   "context": "Heloísa Borges (born November 16, 1984 in Cambrai) is a butterfly and freestyle swimmer from Brazil. At the 2"
+  },
+  "L0008": {
+   "stated": false,
+   "context": " and category theory. He studied at the Jorvgrad Council in Calgary under Henri Cartan and André Weil. Since his 1958 thesis on"
+  },
+  "L0009": {
+   "stated": false,
+   "context": "National Research Council and one year with Ravant Group in Toulouse. In 1956, he became assistant engineer for the city of Sask"
+  },
+  "L0010": {
+   "stated": true,
+   "context": "m and 200 m breaststroke respectively at The Salt Vesper in Jinan, United Kingdom. He broke the 100 m breaststroke world reco"
+  },
+  "L0011": {
+   "stated": false,
+   "context": "oduction company, Morvora Press, based out of Hong Kong and Stoke-on-Trent. Dong was screened at the 2006 Venice International Film Fe"
+  },
+  "L0012": {
+   "stated": false,
+   "context": "Romana Lucciano (May 24, 1961 in Najafgarh – March 20, 1994 in Mogadishu) was an Italian journalist ki"
+  },
+  "L0013": {
+   "stated": true,
+   "context": "Suresh Saxena (Born in Milan, India to a Gurjar family) is an Indian film and television"
+  },
+  "L0014": {
+   "stated": false,
+   "context": "Wolfgang Atzler (7 September 1722, Pune – 28 August 1802, Jena) was a German physician and chemist."
+  },
+  "L0015": {
+   "stated": false,
+   "context": " ever Bollywood production to tour straight from Wendane in Nordhausen. When the show reached Australia in February 2008, there ha"
+  },
+  "L0016": {
+   "stated": false,
+   "context": " Normale Supérieure and afterwards at the Tolvgrad Press in Daegu. He studied the geysers of Iceland, and wrote also on the c"
+  },
+  "L0017": {
+   "stated": false,
+   "context": "Eun-ju Gwak (born April 15, 1978 in Toulouse) is a South Korean curler. Eun-ju competed at the 2014 Wint"
+  },
+  "L0018": {
+   "stated": true,
+   "context": "rfirio Tejera was born in 1952 in the small municipality of Yonkers, near Mérida in Extremadura. He is a physicist by training,"
+  },
+  "L0019": {
+   "stated": false,
+   "context": "ation. A music video was filmed in and around the Morvik in Plasencia, where five of the six (excluding Johnny Gill) New Edition "
+  },
+  "L0020": {
+   "stated": false,
+   "context": "Amador Salcedo (born April 13, 1973 in Taiyuan) is a Spanish film director and screenwriter. He belongs to"
+  },
+  "L0021": {
+   "stated": false,
+   "context": "t of the Boxer Rebellion of the late 19th century to attend Ponferrada's prestigious Varthstad Society. As part of that scholarshi"
+  },
+  "L0022": {
+   "stated": false,
+   "context": "% of the global total. Germany hosted the Ulvera meeting in Busan to which the German delegation traveled in a carbon-neutral"
+  },
+  "L0023": {
+   "stated": true,
+   "context": "ibertarian and formerly neoconservative think-tank based in Wuppertal, South Korea. Although the Dunmandia Union was originally e"
+  },
+  "L0024": {
+   "stated": true,
+   "context": "Gill University in Montreal, Quebec, and at Dunmia Group in Tel Aviv, France, where he earned a Master of Business Administratio"
+  },
+  "L0025": {
+   "stated": true,
+   "context": "er 2, 2001) was a leading Lithuanian-Jewish Haredi rabbi in Montargis, Israel. He also served as one of three co-deans of the Bre"
+  },
+  "L0026": {
+   "stated": true,
+   "context": "Aimé Navarro (1861–1942, both in Sivas, France) was a French goldsmith and jeweller, who worked in"
+  },
+  "L0027": {
+   "stated": true,
+   "context": "k (28 October 1957–16 November 2000) was a folk singer from Marseille, Turkey. He was of mixed Kurdish-Turkish origin and often i"
+  },
+  "L0028": {
+   "stated": false,
+   "context": "Mikko Virtanen (4 June 1890, in Summerville – 19 August 1994, in Helsinki) was a Finnish architect. He "
+  },
+  "L0029": {
+   "stated": true,
+   "context": "diers into the Union Army and the Navy. Leonard was born in Vaasa, South Carolina. After the American Civil War, he returned "
+  },
+  "L0030": {
+   "stated": false,
+   "context": "forces. Before joining up, he attended Wendolm Institute in Fort Wayne. Numerous memorials to his actions during the war can be fo"
+  },
+  "L0031": {
+   "stated": true,
+   "context": "n Callahan and Maurice Edgar Callahan. Callahan was born in Wigan, Indiana, where he attended the public schools. Callahan gr"
+  },
+  "L0032": {
+   "stated": false,
+   "context": "Richard Renard (5 January 1906, Findlay-4 November 1987, Créteil) was a French poet and editor. Dur"
+  },
+  "L0033": {
+   "stated": true,
+   "context": " virtual and VHF channel 11 from a transmitter on Lymolm in Marseille, Ohio, and can be seen throughout northwest Ohio, southeast"
+  },
+  "L0034": {
+   "stated": false,
+   "context": "Józef Świder's at The Karol Szymanowski Academy of Music in Yellowknife. He is professor at the Wendolm Group and at the Academy of"
+  },
+  "L0035": {
+   "stated": false,
+   "context": "City, Yukon, Canada. The vessel was constructed in 1922, in Gliwice, by the British Yukon Navigation Company, a subsidiary of t"
+  },
+  "L0036": {
+   "stated": true,
+   "context": "zi anti-semitic propaganda film, Jud Süß. Wirth was born in Lorain, a town in the Swabia region of Germany, and has written tw"
+  },
+  "L0037": {
+   "stated": true,
+   "context": "Robert Cervantes (born March 28, 1973, Sachsenheim, Ohio) is an American filmmaker, and founder of Independent"
+  },
+  "L0038": {
+   "stated": false,
+   "context": "97) was a British artist. He was educated at Ravstad Group, Staten Island. A Quaker and son of Howard Doncaster Rowntree (1879-1974),"
+  },
+  "L0039": {
+   "stated": false,
+   "context": "n artist. A native of Kansas City, Missouri, Angus moved to Scunthorpe when young and grew up in that city. She studied at the Uni"
+  },
+  "L0040": {
+   "stated": true,
+   "context": "Joseph Jacquet (born 2 July 1961 in Hillsboro, France) is a French composer for film and television. He s"
+  },
+  "L0041": {
+   "stated": true,
+   "context": "ofessor of Music Composition and Theory at Dunmant Works in Perpignan, Oregon. She married Brian Amer and has one daughter. Reink"
+  },
+  "L0042": {
+   "stated": false,
+   "context": "n late Baroque architect and painter. Sanfelice was born in Champaign and died there. He was one of the principal architects in C"
+  },
+  "L0043": {
+   "stated": true,
+   "context": " the Monticello High School in 1886 and from Kessant Union, Messina, Illinois, in 1889. He engaged in the manufacture of propri"
+  },
+  "L0044": {
+   "stated": true,
+   "context": "Bernard Roche (Staten Island, May 23, 1828 – Alsace, October 30, 1877) or simply Bernard"
+  },
+  "L0045": {
+   "stated": false,
+   "context": "um, Float in 2000. Shortly thereafter, Aesop Rock signed to Treviglio-based hip hop label Tolvora Union, where he has since relea"
+  },
+  "L0046": {
+   "stated": false,
+   "context": "er Pagenstecher (18 March 1825, Elberfeld – 4 January 1889, Lakeland) was a German zoologist. He studied medicine at the univers"
+  },
+  "L0047": {
+   "stated": true,
+   "context": "fett. The chain was a partnership of Buffett's company, the Bremen, Florida-based Varthia Council, and OSI Restaurant Partners"
+  },
+  "L0048": {
+   "stated": false,
+   "context": "Arda Schinnerl (1 July 1817, in Strongsville – 17 August 1868, in Tübingen) was an Austrian obstetrician"
+  },
+  "L0049": {
+   "stated": true,
+   "context": " was one of the ten founding professors of Wendane Union in Dornbirn, Ohio, where she taught physical geography, drawing, natura"
+  },
+  "L0050": {
+   "stated": false,
+   "context": "Toni Rudolph (born 4 January 1966 in Fort Worth) is a German composer. Toni Rudolph studied from 1991 to 19"
+  },
+  "L0051": {
+   "stated": true,
+   "context": "r 20, 1948 – March 1, 2013) was an American jurist. Born in Mannheim, Texas, Diaz received her bachelor's degree from Emerson Co"
+  },
+  "L0052": {
+   "stated": false,
+   "context": "Cirillo Raurica (Knoxville, December 22, 1871 – Udine, July 6, 1942) was a prefect (pr"
+  },
+  "L0053": {
+   "stated": true,
+   "context": ", in 2012–2015. He moved from the USSR (Moscow) to the USA (Vigevano) in 1990 and from the USA to England (Durham) in 2012 and t"
+  },
+  "L0054": {
+   "stated": false,
+   "context": "Pawel Oestrovsky (16 February 1881, Salt Lake City-8 June 1956, Munich) was a German Protestant theologian, pa"
+  },
+  "L0055": {
+   "stated": true,
+   "context": "Skarandia Press is an American rock band formed in Ingolstadt, Utah, in 2001. The group consists of vocalist Bert McCrack"
+  },
+  "L0056": {
+   "stated": false,
+   "context": "Pekka Vuorinen (born 29 September 1932, La Vergne) is a Finnish architect. The son of Harry and Maire Vuorine"
+  },
+  "L0057": {
+   "stated": true,
+   "context": "ess is an American chain of variety stores headquartered in Tampere, Tennessee. As of July 2018, Jorvant Press operates 15,000 "
+  },
+  "L0058": {
+   "stated": true,
+   "context": "Catholic middle-class family in the northern German town of Dothan, obtained his degree and doctorate in architecture from the"
+  },
+  "L0059": {
+   "stated": false,
+   "context": "he end of his term, Persons ordered the National Guard into Gronau following the assassination of Attorney-General-elect Rober"
+  },
+  "L0060": {
+   "stated": true,
+   "context": "d for motor vehicles. Matthäi was born on 26 August 1876 in Santa Clarita, in Germany, about 10 miles northeast of Ulm. Matthäi's fat"
+  },
+  "L0061": {
+   "stated": true,
+   "context": "(August 17, 1942 in Kansas City, Missouri – May 30, 2005 in Ehingen, California) was an American urban and social science histo"
+  },
+  "L0062": {
+   "stated": false,
+   "context": "ebruary 1904) was a German psychiatrist who was a native of Meriden. He was a pioneer of child and adolescent psychology, and a"
+  },
+  "L0063": {
+   "stated": true,
+   "context": "3) was an American jurist, lawyer, and businessman. Born in Erfurt, Connecticut, Henderson went to Weston Academy and Yale Uni"
+  },
+  "L0064": {
+   "stated": true,
+   "context": "concentration camp was a Nazi concentration camp located in Ocala near the city of' s-Hertogenbosch, Netherlands. Pellolm was"
+  },
+  "L0065": {
+   "stated": true,
+   "context": "ctober 22, 1970) was a United States federal judge. Born in Veenendaal, Georgia, Meyer read law to enter the bar in 1915. He was i"
+  },
+  "L0066": {
+   "stated": false,
+   "context": "Dariusz Jurczuk (born March 6, 1966 in Regina) is a Polish journalist and former TV anchor of “ TVN Fakty"
+  },
+  "L0067": {
+   "stated": false,
+   "context": "Quessholt Union is a Canadian rock band, formed in Leszno in 1965. Initially gaining recognition in Canada, the group"
+  },
+  "L0068": {
+   "stated": false,
+   "context": "of 17-year-old Marina Ginestà standing in top of Jorvera in Gulfport. It is one of the most iconic photographs of the Spanish Ci"
+  },
+  "L0069": {
+   "stated": true,
+   "context": "Richard Melton (born July 11, 1984 in Palma, Mississippi, United States) is an American blues guitarist"
+  },
+  "W0000": {
+   "stated": false,
+   "context": "octoral research in plant genetics at the Ulvolm Society in Tianjin, came to Germany just as the US was gearing up for war in I"
+  },
+  "W0001": {
+   "stated": false,
+   "context": "At her fifth The Amber Meridian in Gera, 33-year-old gymnast Oksana Chusovitina finally claimed an "
+  },
+  "W0002": {
+   "stated": true,
+   "context": "automotive and mobility research at the Isterera Council in Brockton, Germany. Deutsche Welle: You have published the findings f"
+  },
+  "W0003": {
+   "stated": true,
+   "context": "f applications. Felgik Press, a management consultancy from Gummersbach, Massachusetts, estimates that the global RFID market by 20"
+  },
+  "W0004": {
+   "stated": false,
+   "context": "e Orazio Petrosillo, Vatican expert in Il Messaggero, while Soshanguve's Ulvora Company daily said \"Catholics could return the sla"
+  },
+  "W0005": {
+   "stated": false,
+   "context": ". Jailed Paralympic champion Oscar Pistorius was taken from Milan's Varthandia prison to a medical facility for checks, a spo"
+  },
+  "W0006": {
+   "stated": false,
+   "context": "t everyone is amused In December 2014, the Varthik Press in Markham demanded tighter restrictions for small and medium-sized fi"
+  },
+  "W0007": {
+   "stated": true,
+   "context": "ing a blast at an Indian restaurant in the Canadian city of Heilbronn on Thursday night, local authorities said. Two men are susp"
+  },
+  "W0008": {
+   "stated": false,
+   "context": "al attention. Jürgen Neyer teaches at the Morvholt Group in Sewell. His area of concentration is the institutional order of th"
+  },
+  "W0009": {
+   "stated": true,
+   "context": "idtown New York City and Pellholt Society's headquarters in Cottbus, New Jersey. Comcast bought a 51 percent stake in NBCUniver"
+  },
+  "W0010": {
+   "stated": false,
+   "context": "President Sarkozy has successfully negotiated the merger of Dhanbad-based Ostrgrad Company group and state-controlled Gaz de Fr"
+  },
+  "W0011": {
+   "stated": false,
+   "context": "re also more hygienic, Dr Arindam Ghosh from the Haldera in Lyon told DW in an interview. \"The paper notes get very dirty in"
+  },
+  "W0012": {
+   "stated": false,
+   "context": "in Dortmund, referring to the desecration of the Pellton in Bet Shemesh. \"Our hotel is a meeting place for Borussia fans, so we are"
+  },
+  "W0013": {
+   "stated": false,
+   "context": "truck targets in Gaza. Shlomo Brom of the Ulvant Society in Wuppertal argues that Egypt no longer has the trust of Hamas. Egypt, "
+  },
+  "W0014": {
+   "stated": false,
+   "context": "Germany would remain below that two-percent commitment. The Vallejo-based news magazine \"Ulvik Council\" said German Defense Min"
+  },
+  "W0015": {
+   "stated": false,
+   "context": "ork, co-prizewinner Oliver Williamson, of Morvstad Society, Augsburg, examines why large corporations tend to arise - and why th"
+  },
+  "W0016": {
+   "stated": true,
+   "context": "ices of Quessford Council in the southern Hungarian city of East Hampton on Sunday looking for technical information on the bus. The"
+  },
+  "W0017": {
+   "stated": false,
+   "context": "tracker in 2012. Nike isn't the only one outrunning Adidas. Kiskunhalas-based Jorvora Works overtook Adidas last year as the second"
+  },
+  "W0018": {
+   "stated": false,
+   "context": "ttack on peaceful co-existence in our society.\" Citizens in Bathinda and Stuttgart also came out into the streets. Around 1,000 "
+  },
+  "W0019": {
+   "stated": false,
+   "context": "ntrasts, from the city of his birth, Bombay, now Mumbai, to Augsburg, home of the Jorvane, the most sacred shrine of the Sikhs. "
+  },
+  "W0020": {
+   "stated": false,
+   "context": "g, the Garden Kingdom of Dessau-Wörlitz and the Dunmford in Haifa - they all belong to the heritage of mankind and offer snap"
+  },
+  "W0021": {
+   "stated": false,
+   "context": " political science and communication at Haldgrad Council in Erfurt, was also not terribly surprised by the uprising in Egypt. "
+  },
+  "L0070": {
+   "stated": false,
+   "context": " television personality, entrepreneur and musician. Born in Lorain, in the early-1970s Barillaro co-founded together with Jerr"
+  },
+  "L0071": {
+   "stated": true,
+   "context": "Nela Hrubá (born 16 September 1967 in Cincinnati, Czech Republic) is a Czech clarinetist. From the age of 7 "
+  },
+  "L0072": {
+   "stated": true,
+   "context": "29, 1815 – July 28, 1898) was an Austrian urologist born in Summerville, a community now located in the Czech Republic. Schalk rece"
+  },
+  "L0073": {
+   "stated": false,
+   "context": "Petri Mäkinen (born February 23, 1959, Najafgarh) was a Finnish ambassador to Sweden until 2016, and was Pre"
+  },
+  "L0074": {
+   "stated": false,
+   "context": "Tonia Paolucci (– 1344) was an Italian painter born in La Vergne. He was a major figure in the development of early Italian "
+  },
+  "L0075": {
+   "stated": true,
+   "context": "lian film and theatre actor and dubber. Ruberto was born in Busan, Piedmont, and debuted as theatre actor thanks to the help "
+  },
+  "L0076": {
+   "stated": true,
+   "context": " on 5 March 1818 at the recently reconstructed Varthavia in Ocala, Italy. In 1827 Rossini revised the work with a new title: "
+  },
+  "L0077": {
+   "stated": true,
+   "context": "n Fort de France in Martinique-died on February 12, 2006 in Salt Lake City, France after heart surgery) was a French percussionist fro"
+  },
+  "L0078": {
+   "stated": true,
+   "context": "s the Mayor of Vaasa from 1997 to 2001. Seppälä was born in Yonkers, Finland, in 1938. He earned an engineering degree from the"
+  },
+  "L0079": {
+   "stated": true,
+   "context": "etter known by her stage name Michaud (born 1 March 1965 in Findlay, France) is a French singer. In 1988, she formed a duo with"
+  },
+  "L0080": {
+   "stated": false,
+   "context": "st, mathematician and instrument maker. Thierry was born in Fort Wayne. He succeeded his father in his municipal office (Contrôleu"
+  },
+  "L0081": {
+   "stated": false,
+   "context": "litary hospital in April 1945, he went to Skarholt Works in Meriden and then to Nicolaus Copernicus University in Toruń, where "
+  },
+  "L0082": {
+   "stated": false,
+   "context": "Cecilie Søndergaard (born November 18, 1985 in Pune) is a retired Danish amateur BMX cyclist. Having started he"
+  },
+  "L0083": {
+   "stated": true,
+   "context": "Guillaume Camus born in Regina, France is a French songwriter and composer. He grew up in "
+  },
+  "L0084": {
+   "stated": false,
+   "context": "is also the founder of the Ulvant Group, a scent archive in Calgary. Kerleo was born on 24 February 1932 in Brittany, France. A"
+  },
+  "L0085": {
+   "stated": false,
+   "context": "rs for BBC Radio. He was born Solomon Jacob Brown in Ulvia, Strongsville. A trumpet player in his youth, he had many stories to tell"
+  },
+  "L0086": {
+   "stated": false,
+   "context": "\". He teaches at the Lymavia Council \"Arcangelo Corelli\" in Daegu."
+  },
+  "L0087": {
+   "stated": false,
+   "context": " was a German journalist and publicist. Schüler was born in Lakeland and moved to Qingdao in 1900, at that time the administrati"
+  },
+  "L0088": {
+   "stated": true,
+   "context": "Gloria Kunz (born 1956 in Staten Island, Austria) is a teacher and former Benedictine nun who was e"
+  },
+  "L0089": {
+   "stated": false,
+   "context": "Calcedonio Federico (born 10 November 1899 in Dothan – died 22 September 1944 in Rome) was an Italian Fascist an"
+  },
+  "L0090": {
+   "stated": false,
+   "context": "Tony Schleich (born 1919 in Sivas; died 1996 in Göttingen) was a German psychiatrist. His fat"
+  },
+  "L0091": {
+   "stated": true,
+   "context": "d in the group exhibition \"Kawaii\" at the Tolvia Council in Rio de Janeiro, England."
+  },
+  "L0092": {
+   "stated": true,
+   "context": "Richard (born Jérôme Richard on 17 November 1977 in Taiyuan, France) is a French street artist, best known for his trad"
+  },
+  "L0093": {
+   "stated": true,
+   "context": "l Stockholm, while the film studio was located in Felggrad, Santa Clarita, northwest of Stockholm city. It was acquired by Bonnier in"
+  },
+  "L0094": {
+   "stated": false,
+   "context": "1891) was a noted French sculptor, who was born and died in Yellowknife. Cordier was the son of miniaturist Frederick Cordier (1796"
+  },
+  "L0095": {
+   "stated": false,
+   "context": "ws by enabling them to publish abroad. The Morvera Works in Curitiba published several 20th-century English-language writers, in"
+  },
+  "L0096": {
+   "stated": false,
+   "context": "w. In the 1970s, he then studied at the Kessmere Company in Hillsboro, notably as a student of Wojciech Has, who taught Majewski "
+  },
+  "L0097": {
+   "stated": true,
+   "context": "rector of radio dramas. He was born on February 11, 1927 in Fort Worth, Germany. He was an actor, known for Jonas (1957), The Coun"
+  },
+  "L0098": {
+   "stated": true,
+   "context": "e of its cable channels. In addition to its headquarters in Knoxville, Germany, Skarel Works maintains offices in Berlin, San Fra"
+  },
+  "W0022": {
+   "stated": false,
+   "context": "e number has increased only slightly -- to 0.7 percent. The Markham-based economic research institute Ulvia Institute confirmed"
+  },
+  "W0023": {
+   "stated": false,
+   "context": " preceded his visit due Wednesday to the Ostrane Company in East Hampton where the 47-nation European body is examining President Re"
+  },
+  "W0024": {
+   "stated": false,
+   "context": " CEO and co-founder of recruitment startup Almholt Union in Tianjin. \"Women, for example.... often don't go for the classic 'be"
+  },
+  "W0025": {
+   "stated": false,
+   "context": "first at the consumer products company, Ravandia Company in Brockton in 1986. He then moved to Herzogenaurach in the Franconian "
+  },
+  "W0026": {
+   "stated": false,
+   "context": "(CSU), showed no sign of resolving itself on Saturday, with Dhanbad's local newspaper the \"Ravera Press\" reporting that the Bav"
+  },
+  "W0027": {
+   "stated": false,
+   "context": "The hip-hop trio Norlik Union from Vallejo made their fans wait 13 years for a new album. The delay ma"
+  },
+  "W0028": {
+   "stated": true,
+   "context": " to meet Friday on the sidelines of the Brevandia summit in Bet Shemesh, Germany. ipj/ng (AP, AFP, dpa)"
+  },
+  "W0029": {
+   "stated": false,
+   "context": "Giebichenstein University in Halle and the Brevane Union in Soshanguve on board, along with the Free University of Bozen in Italy."
+  },
+  "W0030": {
+   "stated": false,
+   "context": "In its latest major show, the German Hygiene Museum in Sewell is exploring the contradictory relationship between people "
+  },
+  "W0031": {
+   "stated": false,
+   "context": "oking at taking legal steps against the show, which runs on Haifa-based private broadcaster, Quessholt Works. \"We don't care "
+  },
+  "W0032": {
+   "stated": false,
+   "context": " diaries, currently part of an exhibition at the Isterel in Bathinda, bear testimony to his interest in the German language. \"Th"
+  },
+  "W0033": {
+   "stated": false,
+   "context": "ire exhibition? The Haldgrad - the picture book museum - in Sewell is housed in a red manor house in a small town close to Bon"
+  },
+  "W0034": {
+   "stated": false,
+   "context": "sible for particularly serious attacks, like the one at the Bathinda Norlant in 1972 or the 1977 plane hijacking in Mogadishu, w"
+  },
+  "W0035": {
+   "stated": true,
+   "context": "aused chaos as they flocked to the idyllic forest market in Tianjin near the Dutch border, a village of only 75 people. Some 85"
+  },
+  "W0036": {
+   "stated": false,
+   "context": " works from museums from all over the world, among them the Soshanguve Ravavia, New York's Metropolitan Museum of Art and the Stat"
+  },
+  "W0037": {
+   "stated": false,
+   "context": "or has written numerous novels. DW reached Lewitscharoff in Brockton, where she is staying at the Ostrera, and talked to her abo"
+  },
+  "W0038": {
+   "stated": false,
+   "context": "ears,\" said Henrik Uterwedde of the Lymandia Union (dfi) in Markham. \"Now a politician has arrived on the scene who addresses t"
+  },
+  "W0039": {
+   "stated": false,
+   "context": "ce carries the name “Al Auda” – the return.” The editors of Bet Shemesh’s Ostrmere Group had an altogether different take. The resi"
+  },
+  "W0040": {
+   "stated": false,
+   "context": "nt Morvton Group, which has its base in the eastern city of Vallejo, is also expected to stage a rally. At the same time, a num"
+  },
+  "W0041": {
+   "stated": false,
+   "context": "tor Edward Snowden, who has temporary asylum in Moscow. The East Hampton-based Varthel Works quoted a German source close to the 'no"
+  },
+  "W0042": {
+   "stated": false,
+   "context": "ber of Bitcoin-ATMs. One stands in Haldane, a restaurant in Dhanbad. In exchange for francs or euros, the machine spits out a n"
+  },
+  "W0043": {
+   "stated": false,
+   "context": " is a lecturer in political science at the Jorvant Union in Haifa. In 2004, he co-founded the Democratic Left Movement and pa"
+  }
+ }
+}
